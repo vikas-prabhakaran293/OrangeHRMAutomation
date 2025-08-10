@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="2" total="20" passed="18" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-10T15:14:42 IST" name="Suite" finished-at="2025-08-10T15:16:39 IST" duration-ms="116529">
+    <groups>
+    </groups>
+    <test started-at="2025-08-10T15:14:42 IST" name="Test" finished-at="2025-08-10T15:16:39 IST" duration-ms="116529">
+      <class name="orangeHRMTestCases.loginPageTestCase">
+        <test-method is-config="true" signature="loadConfig()[pri:0, instance:orangeHRMTestCases.loginPageTestCase@79e2c065]" started-at="2025-08-10T15:14:42 IST" name="loadConfig" finished-at="2025-08-10T15:14:42 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadConfig -->
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:orangeHRMTestCases.loginPageTestCase@79e2c065]" started-at="2025-08-10T15:14:42 IST" name="launchBrowser" finished-at="2025-08-10T15:14:55 IST" duration-ms="13003" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="checkTheLoginPage()[pri:1, instance:orangeHRMTestCases.loginPageTestCase@79e2c065]" started-at="2025-08-10T15:14:55 IST" name="checkTheLoginPage" finished-at="2025-08-10T15:14:55 IST" duration-ms="32" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkTheLoginPage -->
+        <test-method signature="checkBrandingImage()[pri:2, instance:orangeHRMTestCases.loginPageTestCase@79e2c065]" started-at="2025-08-10T15:14:55 IST" name="checkBrandingImage" finished-at="2025-08-10T15:14:58 IST" duration-ms="2518" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkBrandingImage -->
+        <test-method signature="loginPageLogo()[pri:3, instance:orangeHRMTestCases.loginPageTestCase@79e2c065]" started-at="2025-08-10T15:14:58 IST" name="loginPageLogo" finished-at="2025-08-10T15:14:58 IST" duration-ms="25" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginPageLogo -->
+        <test-method signature="loginPageTitle()[pri:4, instance:orangeHRMTestCases.loginPageTestCase@79e2c065]" started-at="2025-08-10T15:14:58 IST" name="loginPageTitle" finished-at="2025-08-10T15:14:58 IST" duration-ms="52" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginPageTitle -->
+        <test-method signature="forgotPasswordDisplayed()[pri:5, instance:orangeHRMTestCases.loginPageTestCase@79e2c065]" started-at="2025-08-10T15:14:58 IST" name="forgotPasswordDisplayed" finished-at="2025-08-10T15:14:58 IST" duration-ms="44" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- forgotPasswordDisplayed -->
+        <test-method signature="verifyTheRequiredfieldvalidation()[pri:6, instance:orangeHRMTestCases.loginPageTestCase@79e2c065]" started-at="2025-08-10T15:14:58 IST" name="verifyTheRequiredfieldvalidation" finished-at="2025-08-10T15:15:01 IST" duration-ms="2929" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTheRequiredfieldvalidation -->
+        <test-method signature="verifyTheUsernamefieldvalidationoid()[pri:7, instance:orangeHRMTestCases.loginPageTestCase@79e2c065]" started-at="2025-08-10T15:15:01 IST" name="verifyTheUsernamefieldvalidationoid" finished-at="2025-08-10T15:15:05 IST" duration-ms="3926" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTheUsernamefieldvalidationoid -->
+        <test-method signature="verifyThePasswordfieldvalidationoid()[pri:8, instance:orangeHRMTestCases.loginPageTestCase@79e2c065]" started-at="2025-08-10T15:15:05 IST" name="verifyThePasswordfieldvalidationoid" finished-at="2025-08-10T15:15:09 IST" duration-ms="3919" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyThePasswordfieldvalidationoid -->
+        <test-method signature="loginwithInvalidUsername()[pri:9, instance:orangeHRMTestCases.loginPageTestCase@79e2c065]" started-at="2025-08-10T15:15:09 IST" name="loginwithInvalidUsername" finished-at="2025-08-10T15:15:11 IST" duration-ms="2392" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginwithInvalidUsername -->
+        <test-method signature="loginwithInvalidPassword()[pri:10, instance:orangeHRMTestCases.loginPageTestCase@79e2c065]" started-at="2025-08-10T15:15:11 IST" name="loginwithInvalidPassword" finished-at="2025-08-10T15:15:13 IST" duration-ms="2007" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginwithInvalidPassword -->
+        <test-method signature="loginwithInvalidUNandPWD()[pri:11, instance:orangeHRMTestCases.loginPageTestCase@79e2c065]" started-at="2025-08-10T15:15:13 IST" name="loginwithInvalidUNandPWD" finished-at="2025-08-10T15:15:15 IST" duration-ms="1661" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginwithInvalidUNandPWD -->
+        <test-method signature="verifyForgotPwd()[pri:12, instance:orangeHRMTestCases.loginPageTestCase@79e2c065]" started-at="2025-08-10T15:15:15 IST" name="verifyForgotPwd" finished-at="2025-08-10T15:15:16 IST" duration-ms="1757" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyForgotPwd -->
+        <test-method signature="verifyValidCredentials()[pri:13, instance:orangeHRMTestCases.loginPageTestCase@79e2c065]" started-at="2025-08-10T15:15:16 IST" name="verifyValidCredentials" finished-at="2025-08-10T15:15:18 IST" duration-ms="1838" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyValidCredentials -->
+        <test-method is-config="true" signature="closeApp()[pri:0, instance:orangeHRMTestCases.loginPageTestCase@79e2c065]" started-at="2025-08-10T15:16:39 IST" name="closeApp" finished-at="2025-08-10T15:16:39 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeApp -->
+      </class> <!-- orangeHRMTestCases.loginPageTestCase -->
+      <class name="orangeHRMTestCases.EmployeesCRUDfunctionalites">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:orangeHRMTestCases.EmployeesCRUDfunctionalites@1d2adfbe]" started-at="2025-08-10T15:15:18 IST" name="launchBrowser" finished-at="2025-08-10T15:15:18 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="OpenPIM()[pri:1, instance:orangeHRMTestCases.EmployeesCRUDfunctionalites@1d2adfbe]" started-at="2025-08-10T15:15:18 IST" name="OpenPIM" finished-at="2025-08-10T15:15:20 IST" duration-ms="1932" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- OpenPIM -->
+        <test-method signature="OpenAddEmployee()[pri:2, instance:orangeHRMTestCases.EmployeesCRUDfunctionalites@1d2adfbe]" started-at="2025-08-10T15:15:20 IST" name="OpenAddEmployee" finished-at="2025-08-10T15:15:22 IST" duration-ms="1468" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- OpenAddEmployee -->
+        <test-method signature="AddEmployees()[pri:3, instance:orangeHRMTestCases.EmployeesCRUDfunctionalites@1d2adfbe]" started-at="2025-08-10T15:15:22 IST" name="AddEmployees" finished-at="2025-08-10T15:16:26 IST" duration-ms="64079" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AddEmployees -->
+        <test-method signature="SearchtheAddedRecords()[pri:4, instance:orangeHRMTestCases.EmployeesCRUDfunctionalites@1d2adfbe]" started-at="2025-08-10T15:16:26 IST" name="SearchtheAddedRecords" finished-at="2025-08-10T15:16:37 IST" duration-ms="10830" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SearchtheAddedRecords -->
+        <test-method signature="Logout()[pri:5, instance:orangeHRMTestCases.EmployeesCRUDfunctionalites@1d2adfbe]" started-at="2025-08-10T15:16:37 IST" name="Logout" finished-at="2025-08-10T15:16:37 IST" duration-ms="929" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Logout -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:orangeHRMTestCases.EmployeesCRUDfunctionalites@1d2adfbe]" started-at="2025-08-10T15:16:37 IST" name="closeBrowser" finished-at="2025-08-10T15:16:39 IST" duration-ms="1100" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- orangeHRMTestCases.EmployeesCRUDfunctionalites -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
